@@ -27,4 +27,4 @@ _3.node_data removeNode(int num)_: Removes the node with key num from the graph.
 _4.void removeEdge(int src, int dest)_: Removes the edge originating from node with key src to node with key dest. 
 
 
-this was taken from the wiki, there's nothing else to be said as everything here is pretty standard
+this was taken from the readme, there's nothing else to be said as everything here is pretty standard
