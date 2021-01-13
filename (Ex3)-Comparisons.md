@@ -5,7 +5,6 @@ We will compare the runtime on 6 graphs with (10, 100, 1000, 10000, 20000, 30000
 * Connected_Component (Not present in NetworkX)
 
 
-([url=https://ibb.co/cTNgzDj][img]https://i.ibb.co/XJz2mSq/matplotlib.png[/img][/url]
-[url=https://imgbb.com/]free image upload[/url])
+(<a href="https://ibb.co/cTNgzDj"><img src="https://i.ibb.co/XJz2mSq/matplotlib.png" alt="matplotlib" border="0"></a><br /><a target='_blank' href='https://imgbb.com/')
 
 (https://ibb.co/cTNgzDj)
