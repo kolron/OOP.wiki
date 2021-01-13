@@ -14,7 +14,7 @@ All measurements were taken using an AMD Ryzen 5 1600X Six-cores @3.60 GHz, and 
 ***
 
 
-| |Seconds|Python|NetworkX|Java Ex2|
+| Graph|Method|Python|NetworkX|Java Ex2|
 |--- |--------- | ---- | ------ | ------ |
 |G_10_80_0|connected_component()|0|--|0.00148|
 ||connected_components()|0|0|0.0012808|
