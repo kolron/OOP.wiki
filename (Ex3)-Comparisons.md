@@ -4,6 +4,6 @@ We will compare the runtime on 6 graphs with (10, 100, 1000, 10000, 20000, 30000
 * Connected_Components
 * Connected_Component (Not present in NetworkX)
 
-![Comparison Chart](https://app.photobucket.com/u/ronkol/p/eeedd061-da25-4cab-8e2e-5711470f5ee9)
+![Comparison Chart](https://ibb.co/cTNgzDj)
 ![Comparison graphs ](https://app.photobucket.com/u/ronkol/p/f9d58d28-0bb6-4ff3-a8b7-f17035b46f33)
 
