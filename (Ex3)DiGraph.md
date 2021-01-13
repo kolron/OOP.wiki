@@ -36,25 +36,35 @@ A position is not a must, since it is used only for drawing, if no position is e
    ***
 ### Creating a Graph:
 In order to create a graph:
-* Create a new graph g: _g = DiGraph()_
+* Create a new graph g: `g = DiGraph()`
 * Add nodes to the graph and make sure you don't enter a key that doesn't exist, You can add a position but you don't have to : _g.add_node(int key, pos tuple)_ 
-* Connect edges: _g.add_edge(int src, int dest, double w)_
+* Connect edges: `g.add_edge(int src, int dest, double w)`
 And that's it.
 Suppose we create the following graph:
-* _g = DiGraph()_
-* _g.add_node(0)_
-* _g.add_node(1)_
-* _g.add_node(2)_
-* _g.add_node(3)_
-* _g.add_node(4)_
-* _g.add_edge(0, 1, 1)_
-* _g.add_edge(1, 2, 0.5)_
-* _g.add_edge(0, 2, 3)_
-* _g.add_edge(2, 3, 1.147)_
+
+`g = DiGraph()`
+
+`g.add_node(0)`
+
+`g.add_node(1)`
+
+`g.add_node(2)`
+
+`g.add_node(3)`
+
+`g.add_node(4)`
+
+`g.add_edge(0, 1, 1)`
+
+`g.add_edge(1, 2, 0.5)`
+
+`g.add_edge(0, 2, 3)`
+
+`g.add_edge(2, 3, 1.147)`
 
 And we wish to remove the edge between node 2 and 3, and delete node 4, we will do it by writing:
 
-* _g.remove_edge(2, 3)_
-* _g.remove_node(4)_
+`g.remove_edge(2, 3)`
 
+`g.remove_node(4)`
  
