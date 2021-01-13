@@ -27,8 +27,11 @@
 ### **Plotting!**
 Lets take the graph we created in [DiGraph's Wiki page](https://github.com/kolron/OOP/wiki/(Ex3)DiGraph), after deletions.
 to plot the graph we first need to create a GraphAlgo.
-* _ga = GraphAlgo(g)_
-* _ga.plot_graph()_
+ 
+
+`ga = GraphAlgo(g)`
+
+`ga.plot_graph()`
 
 Lets see what we plotted:
 
