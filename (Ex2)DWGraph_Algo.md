@@ -25,6 +25,8 @@ It uses the jsonGraph method, which in turn calls the jsonNodes and jsonEdges me
 In order to load the graph it had to be deserilaized, which took some work as I had to write my GraphDeserializer class that has the deserialize method, that takes as JSON str and turns into a graph.
 it essentialy does the opposite of what save does - uses loadJsonNodes and loadJsonEdges to turn create all nodes in the JSONArray nodes, and than create and connect all Nodes according to the JSONArray edges.
 
+6.connected_components(): This method finds all the Strongly Connected components in the graph, returns them as a array of arrays
+
 The JSON that is eventually produced by save and loaded by load is in the following format:
 {"Edges":[{"src":num0,"w":num1,"dest":num2},..,{...}},{"Nodes":[{"pos":"numx,numy,numz","id":numkey},..,{...}]}
 "
