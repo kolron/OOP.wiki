@@ -32,5 +32,4 @@ to plot the graph we first need to create a GraphAlgo.
 
 Lets see what we plotted:
 
-![](https://user-images.githubusercontent.com/74140353/104471134-29035500-55c3-11eb-8318-38ce14378fe6.png)
-
+![](https://user-images.githubusercontent.com/74140353/104471616-bf377b00-55c3-11eb-92bc-c02ad661148a.png)
