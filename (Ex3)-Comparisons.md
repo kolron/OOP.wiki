@@ -4,7 +4,13 @@ We will compare the runtime on 6 graphs with (10, 100, 1000, 10000, 20000, 30000
 * Connected_Components
 * Connected_Component (Not present in NetworkX)
 
+***
 
+
+## Graph Chart
 <a href="https://ibb.co/cTNgzDj"><img src="https://i.ibb.co/XJz2mSq/matplotlib.png" alt="matplotlib" border="0"></a><br/>
 
+***
+
+## Comparison Chart
 <a href="https://ibb.co/zXNbLPB"><img src="https://i.ibb.co/wSYCbpP/Screenshot-43.png" alt="Screenshot-43" border="0"></a>
