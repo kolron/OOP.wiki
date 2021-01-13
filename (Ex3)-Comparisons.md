@@ -3,6 +3,7 @@ We will compare the runtime on 6 graphs with (10, 100, 1000, 10000, 20000, 30000
 * Shortest_Path
 * Connected_Components
 * Connected_Component (Not present in NetworkX)
+
 All measurements were taken using an AMD Ryzen 5 1600X Six-cores @3.60 GHz, and 16GB of Ram @2133Mhz
 ***
 
