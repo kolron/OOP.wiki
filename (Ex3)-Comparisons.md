@@ -13,8 +13,6 @@ All measurements were taken using an AMD Ryzen 5 1600X Six-cores @3.60 GHz, and 
 
 ***
 
-## Comparison Chart
-<a href="https://ibb.co/zXNbLPB"><img src="https://i.ibb.co/wSYCbpP/Screenshot-43.png" alt="Screenshot-43" border="0"></a>
 
 | |Seconds|Python|NetworkX|Java Ex2|
 |--- |--------- | ---- | ------ | ------ |
