@@ -12,8 +12,8 @@ All measurements were taken using an AMD Ryzen 5 1600X Six-cores @3.60 GHz, and 
 <a href="https://ibb.co/cTNgzDj"><img src="https://i.ibb.co/XJz2mSq/matplotlib.png" alt="matplotlib" border="0"></a><br/>
 
 ***
-
-
+## Table Chart
+All times are presented in seconds
 | Graph|Method|Python|NetworkX|Java Ex2|
 |--- |--------- | ---- | ------ | ------ |
 |G_10_80_0|connected_component()|0|--|0.00148|
