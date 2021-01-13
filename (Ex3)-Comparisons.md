@@ -34,5 +34,5 @@ All measurements were taken using an AMD Ryzen 5 1600X Six-cores @3.60 GHz, and 
 |G_20000_160000_0|connected_components()|13.560579|0|0.1693308|
 ||shortestPath()|9.0633776|0.1010037|0.1517097|
 ||connected_component()|43.927522|--|0.3074093|
-|G_20000_160000_0|connected_components()|49.86155677|0.001|0.3018902|
+|G_30000_240000_0|connected_components()|49.86155677|0.001|0.3018902|
 ||shortestPath()|11.7013178|0.2580583|0.2991646|
