@@ -4,6 +4,12 @@ We will compare the runtime on 6 graphs with (10, 100, 1000, 10000, 20000, 30000
 * Connected_Components
 * Connected_Component (Not present in NetworkX)
 
+Graphs were taken from [here](https://github.com/kolron/OOP/tree/main/Ex3/circle_data)
+
+Here is one of the graphs that we measures on, plotted:
+
+![](https://user-images.githubusercontent.com/74140353/104588270-cb2d4680-5670-11eb-9d8e-40c88e5145f4.png)
+
 All measurements were taken using an AMD Ryzen 5 1600X Six-cores @3.60 GHz, and 16GB of Ram @2133Mhz
 ***
 
