@@ -9,7 +9,7 @@ All measurements were taken using an AMD Ryzen 5 1600X Six-cores @3.60 GHz, and 
 
 
 ## Graph Chart
-![](https://user-images.githubusercontent.com/74140353/104475624-fd369e00-55c7-11eb-8323-274f7d6a4dd5.png)
+![](https://user-images.githubusercontent.com/74140353/104588278-cd8fa080-5670-11eb-8836-e4254eafbacf.png)
 
 ***
 ## Table Chart
