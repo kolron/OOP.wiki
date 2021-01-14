@@ -16,26 +16,32 @@ All measurements were taken using an AMD Ryzen 5 1600X Six-cores @3.60 GHz, and 
 All times are presented in seconds
 | Graph|Method|Python|NetworkX|Java Ex2|
 |--- |--------- | ---- | ------ | ------ |
-|G_10_80_0|connected_component()|0|--|0.00148|
-||connected_components()|0|0|0.0012808|
-||shortestPath()|0.0010017|0|0.000814|
+|G_10_80_1|connected_component()|0|--|0.0015676|
+||connected_components()|0|0|0.0003056|
+||shortestPath()|0.000|0|0.0006238|
 ||||||
-|G_100_800_0|connected_component()|0.0020008|--|0.0038721|
-||connected_components()|0.0010006|0|0.0039732|
-||shortestPath()|0.0019911|0|0.0019781|
+|G_100_800_1|connected_component()|0.0010005|--|0.0048334|
+||connected_components()|0.0010090|0|0.0017843|
+||shortestPath()|0.0015|0|0.0024172|
 ||||||
-|G_1000_8000_0|connected_component()|0.0370088|--|0.0170732|
-||connected_components()|0.0390177|0|0.0313071|
-||shortestPath()|0.0690155|0.0220051|0.0296043|
+|G_1000_8000_1|connected_component()|0.0380089|--|0.0273584|
+||connected_components()|0.0380086|0|0.0257292|
+||shortestPath()|0.0310058|0.0220051|0.0123484|
 ||||||
-|G_10000_80000_0|connected_component()|2.9586726|--|0.0770646|
-||connected_components()|2.9446731|0|0.0843375|
-||shortestPath()|2.5685007|0.0600133|0.0745548|
+|G_10000_80000_1|connected_component()|2.981764|--|0.1132447|
+||connected_components()|2.9956805|0|0.1360544|
+||shortestPath()|10.9824747|0.0600133|0.1143213|
 ||||||
-|G_20000_160000_0|connected_component()|15.3958541|--|0.1351419|
-||connected_components()|13.560579|0|0.1693308|
-||shortestPath()|9.0633776|0.1010037|0.1517097|
+|G_20000_160000_1|connected_component()|14.0575912|--|0.2016633|
+||connected_components()|14.5226342|0|0.1741493|
+||shortestPath()|36.2473049|0.1010037|0.1528228|
 ||||||
-|G_30000_240000_0|connected_component()|43.927522|--|0.3074093|
-||connected_components()|49.86155677|0.001|0.3018902|
-||shortestPath()|11.7013178|0.2580583|0.2991646|
+|G_30000_240000_1|connected_component()|82.666329|--|0.3416005|
+||connected_components()|82.9318892|0.001|0.1235191|
+||shortestPath()|75.0517752|0.2580583|0.2417316|
+
+***
+We can see that networkX is the fastest among the 3, followed (closely) by our Java code, and coming in last by a LARGE margin is our Python code. 
+This is expected as python is slower than Java and is less effective on programs with high runtime.
+This is expressed by the large increase in runtime as the graphs become larger.
+While increased runtime is exepcted as there are physically more nodes and edges to traverse, we can see that NetworkX and Java handle the increase in graph size while python becomes much slower in relative to the other two implementaions. 
